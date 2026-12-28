@@ -11,12 +11,12 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white)](https://daisyui.com/)
 [![MIT License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
-[![Deployed](https://img.shields.io/badge/Deployed-GitHub%20Pages-0ea5e9?style=flat-square&logo=github)](https://safin313-stack.github.io/Assingment-B13-A6-DigiTools-Platform/)
+[![Deployed](https://img.shields.io/badge/Deployed-GitHub%20Pages-0ea5e9?style=flat-square&logo=github)](https://safin313-reborn.github.io/Assingment-B13-A6-DigiTools-Platform/)
 [![PH Batch](https://img.shields.io/badge/Programming%20Hero-Batch%2013-f97316?style=flat-square)](https://web.programming-hero.com)
 
 <br/>
 
-<a href="https://safin313-stack.github.io/Assingment-B13-A6-DigiTools-Platform/">
+<a href="https://safin313-reborn.github.io/Assingment-B13-A6-DigiTools-Platform/">
   <img src="https://img.shields.io/badge/-%F0%9F%9B%A0%EF%B8%8F%20%20LIVE%20DEMO%20%20%E2%86%92-0f3460?style=for-the-badge&logoColor=white" alt="Live Demo" height="42"/>
 </a>
 
@@ -162,12 +162,12 @@ Assingment-B13-A6-DigiTools-Platform/
 
 **Option 1 — Live (instant, no setup)**
 
-> 🔗 **[https://safin313-stack.github.io/Assingment-B13-A6-DigiTools-Platform/](https://safin313-stack.github.io/Assingment-B13-A6-DigiTools-Platform/)**
+> 🔗 **[https://safin313-reborn.github.io/Assingment-B13-A6-DigiTools-Platform/](https://safin313-reborn.github.io/Assingment-B13-A6-DigiTools-Platform/)**
 
 **Option 2 — Run locally**
 
 ```bash
-git clone https://github.com/Safin313-stack/Assingment-B13-A6-DigiTools-Platform.git
+git clone https://github.com/Safin313-REBORN/Assingment-B13-A6-DigiTools-Platform.git
 cd Assingment-B13-A6-DigiTools-Platform
 npm install
 npm run dev
@@ -235,9 +235,9 @@ Front-end Developer · Programming Hero Batch 13
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Safin313--stack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack)
+[![GitHub](https://img.shields.io/badge/GitHub-Safin313--REBORN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN)
 &nbsp;
-[![Live Project](https://img.shields.io/badge/Live%20Project-Visit%20Now-0f3460?style=for-the-badge&logo=vercel&logoColor=white)](https://safin313-stack.github.io/Assingment-B13-A6-DigiTools-Platform/)
+[![Live Project](https://img.shields.io/badge/Live%20Project-Visit%20Now-0f3460?style=for-the-badge&logo=vercel&logoColor=white)](https://safin313-reborn.github.io/Assingment-B13-A6-DigiTools-Platform/)
 
 <br/>
 
